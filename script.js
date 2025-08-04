@@ -6,7 +6,7 @@ const feedback = document.getElementById('feedback');
 const logType = document.getElementById('logType');
 
 // Replace with your own Make.com webhook
-const WEBHOOK_URL = "https://hook.eu2.make.com/YOUR-WEBHOOK-ID";
+const WEBHOOK_URL = "https://hook.eu2.make.com/ehrjouubejgn8uxpy3btcet8j5swenj9";
 
 let recognition;
 if ('webkitSpeechRecognition' in window) {
