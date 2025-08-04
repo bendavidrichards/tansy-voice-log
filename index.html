@@ -1,12 +1,33 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tansy Voice Log</title>
+    <meta charset="UTF-8">
+    <title>Tansy Voice Log</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello from Tansy!</h1>
-  <p>This is a placeholder for your herb-logging assistant UI.</p>
+    <main>
+        <h1>🌿 Tansy Voice Log</h1>
+        <select id="logType">
+            <option value="planting">Planting</option>
+            <option value="harvest">Harvest</option>
+            <option value="drying">Drying</option>
+            <option value="blending">Blending</option>
+        </select>
+
+        <div class="input-area">
+            <textarea id="textInput" placeholder="Type your update or press mic..."></textarea>
+            <div class="controls">
+                <button id="micBtn">🎙️</button>
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+
+        <p id="feedback"></p>
+    </main>
+
+    <script src="script.js"></script>
 </body>
 </html>
